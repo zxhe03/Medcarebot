@@ -23,6 +23,16 @@ The system integrates Llama-3.2-3B-Instruct with Low-Rank Adaptation (LoRA), med
 
 The project investigates how fine-tuning and retrieval augmentation influence response quality, relevance, and conversational consistency.
 
+## Demo
+
+A demonstration of MedCareBot's interactive medical conversational interface built with Gradio.
+
+
+
+https://github.com/user-attachments/assets/275a8cbf-04b1-4954-b962-cf5e1065816e
+
+
+
 ## Key Features
 
 - Medical dialogue fine-tuning using LoRA
