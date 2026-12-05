@@ -35,7 +35,7 @@ The project investigates how fine-tuning and retrieval augmentation influence re
 ## System Architecture
 
 <p align="center">
-  <img src="system_overview.png" width="800" alt="MedCareBot System Architecture"/>
+  <img src="system_overview.png" width="500" alt="MedCareBot System Architecture"/>
 </p>
 
 <p align="center">
