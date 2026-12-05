@@ -34,7 +34,16 @@ The project investigates how fine-tuning and retrieval augmentation influence re
 
 ## System Architecture
 
+<p align="center">
+  <img src="system_overview.png" width="800" alt="MedCareBot System Architecture"/>
+</p>
+
+<p align="center">
+  <em>MedCareBot system workflow integrating LoRA fine-tuning, retrieval-augmented generation, and conversational interaction.</em>
+</p>
+
 The system consists of five main components:
+
 
 | Module | Function |
 |---|---|
